@@ -1,0 +1,17 @@
+{
+  "units": "meters (m)",
+  "coordinate_convention": "length_m along X-axis (horizontal), width_m along Y-axis (vertical)",
+  "door_placement": "Centered along bottom horizontal wall (Y = y0), swinging inward",
+  "min_jamb_clearance_m": 0.15,
+  "min_dimension_m": 0.5,
+  "min_door_width_m": 0.6,
+  "allowed_uses": [
+    "Office",
+    "Meeting",
+    "Storage"
+  ],
+  "grid_layout_cols": 6,
+  "grid_cell_width_m": 11.5,
+  "grid_cell_height_m": 9.5,
+  "silent_imputation": false
+}

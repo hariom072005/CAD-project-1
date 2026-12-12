@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+space_id,SPACE-0001,Synthetic identifier; preserve as text
+length_m,5,Length m; fictional practice value
+width_m,4,Width m; fictional practice value
+door_width_m,1,Door width m; fictional practice value
+use,Meeting,Use; fictional practice value

@@ -1,0 +1,5 @@
+space_id,length_m,width_m,door_width_m,use,status,area_m2,perimeter_m,jamb_clearance_each_side_m,validation_notes
+SYN-T01-NORMAL,5.0,4.0,1.0,Meeting,VALID,20.0,18.0,2.0,Passed all geometric & schema checks
+SYN-T02-MISSING,6.0,,,Office,FAILED_MISSING_INPUT,,,,MISSING_VALUE: 'width_m' is empty or NaN; MISSING_VALUE: 'door_width_m' is empty or NaN
+SYN-T03-CONSTRAINT,2.0,2.0,2.0,Meeting,FAILED_CONSTRAINT,4.0,8.0,0.0,CONSTRAINT_VIOLATION: door_width_m (2.0m) leaves 0.00m jamb clearance per side (requires >= 0.15m per side on length_m=2.0m)
+SYN-T04-MIN-DIM,0.3,3.0,1.0,Storage,FAILED_CONSTRAINT,0.9,6.6,-0.35,CONSTRAINT_VIOLATION: length_m (0.3m) or width_m (3.0m) < min 0.5m; CONSTRAINT_VIOLATION: door_width_m (1.0m) leaves -0.35m jamb clearance per side (requires >= 0.15m per side on length_m=0.3m)

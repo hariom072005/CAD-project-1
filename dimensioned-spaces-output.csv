@@ -1,0 +1,25 @@
+space_id,length_m,width_m,door_width_m,use,status,area_m2,perimeter_m,jamb_clearance_each_side_m,validation_notes
+SPACE-0001,5,4,1,Meeting,VALID,20.0,18.0,2.0,Passed all geometric & schema checks
+SPACE-0002,3,4,1,Office,VALID,12.0,14.0,1.0,Passed all geometric & schema checks
+SPACE-0003,3,6,2,Office,VALID,18.0,18.0,0.5,Passed all geometric & schema checks
+SPACE-0004,5,5,1,Meeting,VALID,25.0,20.0,2.0,Passed all geometric & schema checks
+SPACE-0005,8,5,2,Meeting,VALID,40.0,26.0,3.0,Passed all geometric & schema checks
+SPACE-0006,2,6,1,Storage,VALID,12.0,16.0,0.5,Passed all geometric & schema checks
+SPACE-0007,8,5,2,Office,VALID,40.0,26.0,3.0,Passed all geometric & schema checks
+SPACE-0008,7,2,1,Office,VALID,14.0,18.0,3.0,Passed all geometric & schema checks
+SPACE-0009,4,6,1,Office,VALID,24.0,20.0,1.5,Passed all geometric & schema checks
+SPACE-0010,7,4,2,Storage,VALID,28.0,22.0,2.5,Passed all geometric & schema checks
+SPACE-0011,7,5,2,Office,VALID,35.0,24.0,2.5,Passed all geometric & schema checks
+SPACE-0012,3,5,1,Office,VALID,15.0,16.0,1.0,Passed all geometric & schema checks
+SPACE-0013,7,5,1,Office,VALID,35.0,24.0,3.0,Passed all geometric & schema checks
+SPACE-0014,8,6,1,Meeting,VALID,48.0,28.0,3.5,Passed all geometric & schema checks
+SPACE-0015,8,5,2,Office,VALID,40.0,26.0,3.0,Passed all geometric & schema checks
+SPACE-0016,3,6,2,Storage,VALID,18.0,18.0,0.5,Passed all geometric & schema checks
+SPACE-0017,2,2,2,Meeting,FAILED_CONSTRAINT,4.0,8.0,0.0,CONSTRAINT_VIOLATION: door_width_m (2.0m) leaves 0.00m jamb clearance per side (requires >= 0.15m per side on length_m=2.0m)
+SPACE-0018,7,6,1,Office,VALID,42.0,26.0,3.0,Passed all geometric & schema checks
+SPACE-0019,6,6,2,Office,VALID,36.0,24.0,2.0,Passed all geometric & schema checks
+SPACE-0020,5,4,1,Storage,VALID,20.0,18.0,2.0,Passed all geometric & schema checks
+SPACE-0021,3,3,1,Meeting,VALID,9.0,12.0,1.0,Passed all geometric & schema checks
+SPACE-0022,2,3,1,Meeting,VALID,6.0,10.0,0.5,Passed all geometric & schema checks
+SPACE-0023,3,3,2,Storage,VALID,9.0,12.0,0.5,Passed all geometric & schema checks
+SPACE-0024,3,3,2,Storage,VALID,9.0,12.0,0.5,Passed all geometric & schema checks
